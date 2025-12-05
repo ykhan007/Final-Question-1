@@ -2,7 +2,7 @@
 Title: "Steganography Program"
 Submitted to: "Jonathan Lee"
 Submitted by: "Younus Khan"
-Date: "12-06-2025"
+Date: "12-05-2025"
 ---
 
 # Steganography Program in Python
